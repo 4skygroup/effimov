@@ -4,7 +4,7 @@ import SectionConfortPlusParticulierInv from "../../../components/section/Sectio
 import InterventionTimelineConfortPlusParticulier from "../../../components/time/InterventionTimelineConfortPlusParticulier.tsx";
 import Cta from "../../../components/Cta.tsx";
 import AvantagesOffre from "../../../components/AvantagesOffre.tsx";
-import {avantagesDroite, avantagesGauche, steps} from "../../../data/pages/DataConfortPlusParticulier.tsx";
+import {avantagesDroite, avantagesGauche, steps} from "../../../data/pages/offre1/DataConfortPlusParticulier.tsx";
 
 export default function PageConfortPlusParticulier (){
 

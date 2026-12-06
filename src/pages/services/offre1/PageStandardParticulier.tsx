@@ -3,8 +3,8 @@ import SectionStandardParticulier from "../../../components/section/SectionStand
 import SectionStandardParticulierInv from "../../../components/section/SectionStandardParticulierInv.tsx";
 import InterventionTimelineConfortPlusParticulier
     from "../../../components/time/InterventionTimelineConfortPlusParticulier.tsx";
-import {steps} from "../../../data/pages/DataConfortStandard.tsx";
-import {avantagesDroite, avantagesGauche} from "../../../data/pages/DataConfortStandard.tsx";
+import {steps} from "../../../data/pages/offre1/DataConfortStandard.tsx";
+import {avantagesDroite, avantagesGauche} from "../../../data/pages/offre1/DataConfortStandard.tsx";
 import AvantagesOffre from "../../../components/AvantagesOffre.tsx";
 import Cta from "../../../components/Cta.tsx";
 

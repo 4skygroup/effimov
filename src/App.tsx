@@ -12,6 +12,8 @@ import PageStandardParticulier from "./pages/services/offre1/PageStandardParticu
 import ServiceList from "./components/ServiceList.tsx";
 import {services} from "./data/Services.tsx";
 import PageEcoParticulier from "./pages/services/offre1/PageEcoParticulier.tsx";
+import Service2 from "./pages/services/Service2.tsx";
+import PageConfortPlusTransfert from "./pages/services/offre2/PageConfortPlusTransfert.tsx";
 
 export default function App() {
   return (
@@ -25,11 +27,14 @@ export default function App() {
              {/*<Route path="/a-propos/implentatations" element={} />*/}
 
              <Route path="/services" element={<ServiceList title="Nos services" items={services} />}/>
-             <Route path="/services/demenagement-particulier/" element={<Service1 />} />
+             <Route path="/services/demenagement-particulier" element={<Service1 />} />
              <Route path="/demenagement-particulier/offres/confort-plus" element={<PageConfortPlusParticulier />} />
              <Route path="/demenagement-particulier/offres/confort" element={<PageConfortParticulier />} />
              <Route path="/demenagement-particulier/offres/standard" element={<PageStandardParticulier />} />
              <Route path="/demenagement-particulier/offres/eco" element={<PageEcoParticulier />} />
+
+             <Route path="/services/transert-entreprise" element={<Service2 />} />
+             <Route path="/transert-entreprise/offres/confort-plus" element={<PageConfortPlusTransfert />} />
 
          </Routes>
          <Footer />

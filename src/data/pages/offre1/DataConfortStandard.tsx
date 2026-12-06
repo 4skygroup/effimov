@@ -1,5 +1,5 @@
-import type {TimelineStep} from "../../types/InterventionTimeLineProps.ts";
-import type {PointItem} from "../../types/AvantagesOffreProps.ts";
+import type {TimelineStep} from "../../../types/InterventionTimeLineProps.ts";
+import type {PointItem} from "../../../types/AvantagesOffreProps.ts";
 
 export const steps: TimelineStep[] = [
     {
@@ -8,9 +8,9 @@ export const steps: TimelineStep[] = [
             "Analyse des besoins lors de la visite commerciale et mise en place des diverses protections nécessaires liées aux immeubles, ascenseur, garde-corps pour monte-meubles",
     },
     {
-        title: "Protection des lieux",
+        title: "Préparation emballage fragile et non fragile",
         description:
-            "Analyse des besoins lors de la visite commerciale et mise en place des diverses protections nécessaires liées aux immeubles, ascenseur, garde-corps pour monte-meubles",
+            "Nos équipes dédiées interviendront en amont avec le matériel nécessaire (cartons, caisses vaisselles plastiques, Barrels, penderies, caisses spéciales bois, Bull, papier de soie, etc...)",
     },
     {
         title: "Le plus",
@@ -18,17 +18,16 @@ export const steps: TimelineStep[] = [
         items: [
             "Accrochage / décrochage des luminaires, tableaux etc...",
             "Prestation ménage",
+            "Rebouchage, enduits, peinture",
+            "Branchements box, canal +, câbles, réglages TV,",
+            "Branchement électro-ménager",
+            "Recherche de prestation hôtelière durant votre déménagement.",
         ],
     },
     {
         title: "Déballage du fragile et non fragile et remontage du mobilier",
         description:
             "Nos équipes dédiées seront en charge de tout déballage et remontage du mobilier le nécessitant.",
-    },
-    {
-        title: "Protection des lieux",
-        description:
-            "Analyse des besoins lors de la visite commerciale et mise en place des diverses protections nécessaires liées aux immeubles, ascenseur, garde-corps pour monte-meubles",
     },
     {
         title: "Récupération de nos déchets liés à notre activité",
@@ -40,11 +39,11 @@ export const steps: TimelineStep[] = [
 // Tableau 1 : carte de gauche
 export const avantagesGauche: PointItem[] = [
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: false },
-    { label: "Branchements box, canal +, câbles, réglages TV,", ok: false },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
+    { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: false },
-    { label: "Branchements box, canal +, câbles, réglages TV,", ok: false },
+    { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: false },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: false },
@@ -55,12 +54,12 @@ export const avantagesGauche: PointItem[] = [
 export const avantagesDroite: PointItem[] = [
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
-    { label: "Branchements box, canal +, câbles, réglages TV,", ok: false },
+    { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: false },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: false },
-    { label: "Branchements box, canal +, câbles, réglages TV,", ok: false },
+    { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: false },
 ];

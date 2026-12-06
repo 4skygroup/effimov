@@ -16,9 +16,11 @@ export const navItems: NavItem[] = [
         label: "Services",
         to: "/services",
         sousLiens: [
-            { label: "Déménagement particulier", to: "/services/demenagement-particulier/" },
-            { label: "Service 2", to: "/services/service-2" },
-            { label: "Service 3", to: "/services/service-3" },
+            { label: "Déménagement particulier", to: "/services/demenagement-particulier" },
+            { label: "Service 3 arrive bientôt", to: "/services/transert-entreprise" },
+            { label: "Service 3 arrive bientôt", to: "/services/service-3" },
+            { label: "Service 4 arrive bientôt", to: "/services/service-4" },
+
         ],
     },
     { label: "Actualités", to: "/actualites" },

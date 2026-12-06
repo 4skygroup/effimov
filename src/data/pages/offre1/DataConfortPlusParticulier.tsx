@@ -1,12 +1,7 @@
-import type {TimelineStep} from "../../types/InterventionTimeLineProps.ts";
-import type {PointItem} from "../../types/AvantagesOffreProps.ts";
+import type {TimelineStep} from "../../../types/InterventionTimeLineProps.ts";
+import type {PointItem} from "../../../types/AvantagesOffreProps.ts";
 
 export const steps: TimelineStep[] = [
-    {
-        title: "Protection des lieux",
-        description:
-            "Analyse des besoins lors de la visite commerciale et mise en place des diverses protections nécessaires liées aux immeubles, ascenseur, garde-corps pour monte-meubles",
-    },
     {
         title: "Protection des lieux",
         description:
@@ -51,16 +46,15 @@ export const steps: TimelineStep[] = [
     },
 ];
 
-
 // Tableau 1 : carte de gauche
 export const avantagesGauche: PointItem[] = [
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
-    { label: "Branchements box, canal +, câbles, réglages TV,", ok: false },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
-    { label: "Branchements box, canal +, câbles, réglages TV,", ok: false },
+    { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
+    { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
@@ -69,12 +63,12 @@ export const avantagesGauche: PointItem[] = [
 // Tableau 2 : carte de droite
 export const avantagesDroite: PointItem[] = [
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
-    { label: "Branchements box, canal +, câbles, réglages TV,", ok: false },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
-    { label: "Branchements box, canal +, câbles, réglages TV,", ok: false },
+    { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
+    { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },
     { label: "Branchements box, canal +, câbles, réglages TV,", ok: true },

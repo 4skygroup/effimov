@@ -3,9 +3,9 @@ import SectionEcoParticulier from "../../../components/section/SectionEcoParticu
 import SectionEcoParticulierInv from "../../../components/section/SectionEcoParticulierInv.tsx";
 import InterventionTimelineConfortPlusParticulier
     from "../../../components/time/InterventionTimelineConfortPlusParticulier.tsx";
-import {avantagesDroite, steps} from "../../../data/pages/DataEcoParticulier.tsx";
+import {avantagesDroite, steps} from "../../../data/pages/offre1/DataEcoParticulier.tsx";
 import AvantagesOffre from "../../../components/AvantagesOffre.tsx";
-import { avantagesGauche} from "../../../data/pages/DataEcoParticulier.tsx";
+import { avantagesGauche} from "../../../data/pages/offre1/DataEcoParticulier.tsx";
 import Cta from "../../../components/Cta.tsx";
 
 export default function PageEcoParticulier(){

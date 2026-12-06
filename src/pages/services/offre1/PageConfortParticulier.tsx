@@ -3,7 +3,7 @@ import SectionConfortPlusParticulierInv from "../../../components/section/Sectio
 import HeroConfortParticulier from "../../../components/hero/HeroConfortParticulier.tsx";
 import Cta from "../../../components/Cta.tsx";
 import AvantagesOffre from "../../../components/AvantagesOffre.tsx";
-import {avantagesDroite, avantagesGauche, steps} from "../../../data/pages/DataConfortParticulier.tsx";
+import {avantagesDroite, avantagesGauche, steps} from "../../../data/pages/offre1/DataConfortParticulier.tsx";
 import InterventionTimelineConfortParticulier
     from "../../../components/time/InterventionTimelineConfortParticulier.tsx";
 
