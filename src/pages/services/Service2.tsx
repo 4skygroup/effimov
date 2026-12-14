@@ -33,7 +33,7 @@ export default function Service2 (){
                 offers={[
                     { title: "Confort plus", link: "/transert-entreprise/offres/confort-plus", image: "/images/confort-plus.jpg" },
                     { title: "Confort", link: "/transert-entreprise/offres/confort", image: "/images/confort-plus.jpg" },
-                    { title: "Standard", link: "/transert-entreprise/offres/Standard", image: "/images/confort-plus.jpg" },
+                    { title: "Standard", link: "/transert-entreprise/offres/standard", image: "/images/confort-plus.jpg" },
                     { title: "Eco", link: "/transert-entreprise/offres/eco", image: "/images/confort-plus.jpg" },
                 ]}
             />
