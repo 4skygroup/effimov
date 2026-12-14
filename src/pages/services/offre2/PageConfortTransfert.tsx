@@ -5,7 +5,7 @@ import InterventionTimelineConfortPlusTransfert
     from "../../../components/time/InterventionTimelineConfortPlusTransfert.tsx";
 import {steps} from "../../../data/pages/offre2/DataConfortTransfert.tsx";
 import AvantagesOffre from "../../../components/AvantagesOffre.tsx";
-import {avantagesDroite, avantagesGauche} from "../../../data/pages/offre2/DataConfortPlusTransfert.tsx";
+import {avantagesDroite, avantagesGauche} from "../../../data/pages/offre2/DataConfortTransfert.tsx";
 import Cta from "../../../components/Cta.tsx";
 
 export default function PageConfortTransfert (){
