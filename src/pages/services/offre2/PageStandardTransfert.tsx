@@ -9,7 +9,7 @@ export default function PageStandardTransfert (){
             <HeroStandardTransfert />
 
             <SectionStandardTransfert
-                title="L’offre confort"
+                title="L’offre Standard"
                 text="Depuis 1860, les Déménagements Delacquis vous accompagnent dans tous vos déménagements. Que vous soyez professionnel ou particulier, notre équipe se déplace pour vous en France et à l’international, ainsi que sur les collectivités d’Outre-mer.
                     Nous nous chargeons de l’emballage, de la manutention et du stockage de tous vos objets et meubles, même les plus fragiles. Comme vous l’auriez compris, avec les Déménagements Delacquis, votre déménagement se déroule sans stress, et en toute sérénité."
                 image="/img-tempo.jpg"
@@ -17,7 +17,7 @@ export default function PageStandardTransfert (){
             />
 
             <SectionStandardTransfertInv
-                title="L’offre confort"
+                title="L’offre Standard"
                 text="Depuis 1860, les Déménagements Delacquis vous accompagnent dans tous vos déménagements. Que vous soyez professionnel ou particulier, notre équipe se déplace pour vous en France et à l’international, ainsi que sur les collectivités d’Outre-mer.
                     Nous nous chargeons de l’emballage, de la manutention et du stockage de tous vos objets et meubles, même les plus fragiles. Comme vous l’auriez compris, avec les Déménagements Delacquis, votre déménagement se déroule sans stress, et en toute sérénité."
                 image="/img-tempo.jpg"
